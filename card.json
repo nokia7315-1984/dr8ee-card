@@ -262,10 +262,29 @@
      "contents": [
       {
        "type": "image",
-       "url": "https://nokia7315-1984.github.io/dr8ee-card/v1-p5.jpg",
+       "url": "https://nokia7315-1984.github.io/dr8ee-card/v2-p5.jpg",
        "size": "full",
        "aspectRatio": "1040:2230",
        "aspectMode": "cover"
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "contents": [
+        {
+         "type": "filler"
+        }
+       ],
+       "position": "absolute",
+       "offsetStart": "3.02%",
+       "offsetTop": "84.12%",
+       "width": "93.96%",
+       "height": "6.34%",
+       "action": {
+        "type": "uri",
+        "label": "寫信給小8",
+        "uri": "https://nokia7315-1984.github.io/dr8ee-card/mail.html?openExternalBrowser=1"
+       }
       },
       {
        "type": "box",
