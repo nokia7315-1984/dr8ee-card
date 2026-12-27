@@ -1,0 +1,294 @@
+{
+ "type": "flex",
+ "altText": "小8博士｜蜂行者 柯仲宇的電子名片（8博士農場）",
+ "contents": {
+  "type": "carousel",
+  "contents": [
+   {
+    "type": "bubble",
+    "size": "giga",
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "paddingAll": "0px",
+     "backgroundColor": "#14203B",
+     "contents": [
+      {
+       "type": "image",
+       "url": "https://nokia7315-1984.github.io/dr8ee-card/v1-p1.jpg",
+       "size": "full",
+       "aspectRatio": "1040:2230",
+       "aspectMode": "cover"
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "contents": [
+        {
+         "type": "filler"
+        }
+       ],
+       "position": "absolute",
+       "offsetStart": "3.02%",
+       "offsetTop": "21.98%",
+       "width": "15.71%",
+       "height": "7.33%",
+       "action": {
+        "type": "uri",
+        "label": "分享名片",
+        "uri": "https://liff.line.me/LIFF_ID_HERE"
+       }
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "contents": [
+        {
+         "type": "filler"
+        }
+       ],
+       "position": "absolute",
+       "offsetStart": "6.04%",
+       "offsetTop": "78.90%",
+       "width": "20.54%",
+       "height": "11.27%",
+       "action": {
+        "type": "uri",
+        "label": "打電話",
+        "uri": "tel:+886919204554"
+       }
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "contents": [
+        {
+         "type": "filler"
+        }
+       ],
+       "position": "absolute",
+       "offsetStart": "28.40%",
+       "offsetTop": "78.90%",
+       "width": "20.54%",
+       "height": "11.27%",
+       "action": {
+        "type": "uri",
+        "label": "官方 LINE",
+        "uri": "https://lin.ee/2Eubfiw"
+       }
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "contents": [
+        {
+         "type": "filler"
+        }
+       ],
+       "position": "absolute",
+       "offsetStart": "51.06%",
+       "offsetTop": "78.90%",
+       "width": "20.54%",
+       "height": "11.27%",
+       "action": {
+        "type": "uri",
+        "label": "地圖",
+        "uri": "https://www.google.com/maps/search/?api=1&query=8%E5%8D%9A%E5%A3%AB%E8%BE%B2%E5%A0%B4&query_place_id=ChIJI_D74AvlZzQRbRtoiw825ow"
+       }
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "contents": [
+        {
+         "type": "filler"
+        }
+       ],
+       "position": "absolute",
+       "offsetStart": "73.41%",
+       "offsetTop": "78.90%",
+       "width": "20.54%",
+       "height": "11.27%",
+       "action": {
+        "type": "uri",
+        "label": "Instagram",
+        "uri": "https://www.instagram.com/beedr.8/"
+       }
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "contents": [
+        {
+         "type": "filler"
+        }
+       ],
+       "position": "absolute",
+       "offsetStart": "3.02%",
+       "offsetTop": "90.60%",
+       "width": "93.96%",
+       "height": "8.03%",
+       "action": {
+        "type": "uri",
+        "label": "加官方 LINE 訂購",
+        "uri": "https://lin.ee/2Eubfiw"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "giga",
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "paddingAll": "0px",
+     "backgroundColor": "#14203B",
+     "contents": [
+      {
+       "type": "image",
+       "url": "https://nokia7315-1984.github.io/dr8ee-card/v1-p2.jpg",
+       "size": "full",
+       "aspectRatio": "1040:2230",
+       "aspectMode": "cover"
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "contents": [
+        {
+         "type": "filler"
+        }
+       ],
+       "position": "absolute",
+       "offsetStart": "3.02%",
+       "offsetTop": "90.60%",
+       "width": "93.96%",
+       "height": "8.03%",
+       "action": {
+        "type": "uri",
+        "label": "看小8的養蜂日常",
+        "uri": "https://www.instagram.com/beedr.8/"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "giga",
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "paddingAll": "0px",
+     "backgroundColor": "#14203B",
+     "contents": [
+      {
+       "type": "image",
+       "url": "https://nokia7315-1984.github.io/dr8ee-card/v1-p3.jpg",
+       "size": "full",
+       "aspectRatio": "1040:2230",
+       "aspectMode": "cover"
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "contents": [
+        {
+         "type": "filler"
+        }
+       ],
+       "position": "absolute",
+       "offsetStart": "3.02%",
+       "offsetTop": "90.60%",
+       "width": "93.96%",
+       "height": "8.03%",
+       "action": {
+        "type": "uri",
+        "label": "導航到 8博士農場",
+        "uri": "https://www.google.com/maps/search/?api=1&query=8%E5%8D%9A%E5%A3%AB%E8%BE%B2%E5%A0%B4&query_place_id=ChIJI_D74AvlZzQRbRtoiw825ow"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "giga",
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "paddingAll": "0px",
+     "backgroundColor": "#14203B",
+     "contents": [
+      {
+       "type": "image",
+       "url": "https://nokia7315-1984.github.io/dr8ee-card/v1-p4.jpg",
+       "size": "full",
+       "aspectRatio": "1040:2230",
+       "aspectMode": "cover"
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "contents": [
+        {
+         "type": "filler"
+        }
+       ],
+       "position": "absolute",
+       "offsetStart": "3.02%",
+       "offsetTop": "90.60%",
+       "width": "93.96%",
+       "height": "8.03%",
+       "action": {
+        "type": "uri",
+        "label": "用 LINE 訂購蜂蜜",
+        "uri": "https://lin.ee/2Eubfiw"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "giga",
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "paddingAll": "0px",
+     "backgroundColor": "#14203B",
+     "contents": [
+      {
+       "type": "image",
+       "url": "https://nokia7315-1984.github.io/dr8ee-card/v1-p5.jpg",
+       "size": "full",
+       "aspectRatio": "1040:2230",
+       "aspectMode": "cover"
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "contents": [
+        {
+         "type": "filler"
+        }
+       ],
+       "position": "absolute",
+       "offsetStart": "3.02%",
+       "offsetTop": "90.60%",
+       "width": "93.96%",
+       "height": "8.03%",
+       "action": {
+        "type": "uri",
+        "label": "用 LINE 洽詢服務",
+        "uri": "https://lin.ee/2Eubfiw"
+       }
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
